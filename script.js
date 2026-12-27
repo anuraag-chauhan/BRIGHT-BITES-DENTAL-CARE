@@ -1,51 +1,17 @@
+document.getElementById("appointmentForm").addEventListener("submit", function(event) {
+    event.preventDefault();
 
-// MOBILE MENU
+    let name = document.getElementById("name").value;
+    let phone = document.getElementById("phone").value;
+    let message = document.getElementById("message").value;
 
-const menuBtn = document.getElementById("menuBtn");
-const navLinks = document.getElementById("navLinks");
+    let whatsappMessage = `Hello, I want to book an appointment.
 
-menuBtn.addEventListener("click", function () {
-  navLinks.classList.toggle("active");
+Name: ${name}
+Phone: ${phone}
+Message: ${message}`;
 
-  if (navLinks.classList.contains("active")) {
-    menuBtn.textContent = "✕";
-  } else {
-    menuBtn.textContent = "☰";
-  }
-});
+    let url = "https://wa.me/916375658700?text=" + encodeURIComponent(whatsappMessage);
 
-// CLOSE MENU AFTER CLICKING A LINK
-
-const navItems = document.querySelectorAll("#navLinks a");
-
-navItems.forEach(function (link) {
-  link.addEventListener("click", function () {
-    navLinks.classList.remove("active");
-    menuBtn.textContent = "☰";
-  });
-});
-
-// APPOINTMENT FORM
-
-const appointmentForm = document.getElementById("appointmentForm");
-
-appointmentForm.addEventListener("submit", function (event) {
-  event.preventDefault();
-
-  const name = document.getElementById("patientName").value;
-  const phone = document.getElementById("patientPhone").value;
-  const treatment = document.getElementById("treatment").value;
-
-  if (name.trim() === "" || phone.length !== 10 || treatment === "") {
-    alert("Please enter valid appointment details.");
-    return;
-  }
-
-  alert(
-    "Thank you, " + name +
-    "! Your appointment request has been filled successfully. " +
-    "Please contact the clinic to confirm your appointment."
-  );
-
-  appointmentForm.reset();
+    window.open(url, "_blank");
 });
