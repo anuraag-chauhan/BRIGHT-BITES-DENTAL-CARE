@@ -346,3 +346,504 @@ footer {
         padding: 65px 6%;
     }
 }
+
+
+
+
+
+```css
+/* =========================
+   GLOBAL SETTINGS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #263238;
+    background: #ffffff;
+    overflow-x: hidden;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.container {
+    width: min(92%, 1200px);
+    margin: auto;
+}
+
+section {
+    padding: 70px 0;
+}
+
+h1, h2, h3 {
+    line-height: 1.2;
+}
+
+button, input, textarea {
+    font: inherit;
+}
+
+
+/* =========================
+   HEADER / NAVBAR
+========================= */
+
+header {
+    width: 100%;
+    background: #ffffff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+}
+
+.navbar {
+    width: min(92%, 1200px);
+    min-height: 75px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    color: #087e8b;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #263238;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #087e8b;
+}
+
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    min-height: 580px;
+    display: flex;
+    align-items: center;
+    background: #eaf8f8;
+}
+
+.hero-content {
+    width: min(92%, 1200px);
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 45px;
+}
+
+.hero h1 {
+    font-size: clamp(34px, 4.5vw, 58px);
+    color: #123c46;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 17px;
+    margin-bottom: 25px;
+    color: #52666c;
+}
+
+.hero img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 18px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 25px;
+    background: #087e8b;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 7px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #075d68;
+    transform: translateY(-2px);
+}
+
+
+/* =========================
+   TREATMENT CARDS
+========================= */
+
+.treatments-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.treatment-card {
+    background: #ffffff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 5px 22px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.treatment-card:hover {
+    transform: translateY(-6px);
+}
+
+.treatment-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 22px;
+}
+
+.card-content h3 {
+    font-size: 21px;
+    margin-bottom: 10px;
+    color: #123c46;
+}
+
+.card-content p {
+    color: #66777c;
+    font-size: 15px;
+}
+
+
+/* =========================
+   ABOUT SECTION
+========================= */
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+}
+
+.about-content img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.about-content h2 {
+    font-size: 36px;
+    margin-bottom: 18px;
+}
+
+
+/* =========================
+   REVIEWS
+========================= */
+
+.reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.review-card {
+    padding: 25px;
+    border-radius: 12px;
+    background: #f2fafa;
+}
+
+.review-card p {
+    color: #52666c;
+}
+
+
+/* =========================
+   GALLERY
+========================= */
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+
+/* =========================
+   CONTACT SECTION
+========================= */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: start;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #d6e0e2;
+    border-radius: 7px;
+    outline: none;
+}
+
+.contact-form textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #087e8b;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background: #123c46;
+    color: #ffffff;
+    padding: 35px 5%;
+    text-align: center;
+}
+
+
+/* =========================
+   TABLET - 1024px
+========================= */
+
+@media (max-width: 1024px) {
+
+    .container {
+        width: 90%;
+    }
+
+    .hero-content {
+        gap: 25px;
+    }
+
+    .hero img {
+        height: 350px;
+    }
+
+    .treatments-grid,
+    .reviews-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* =========================
+   TABLET / SMALL LAPTOP
+   768px
+========================= */
+
+@media (max-width: 768px) {
+
+    section {
+        padding: 55px 0;
+    }
+
+    .navbar {
+        min-height: 65px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: auto;
+        padding: 55px 0;
+    }
+
+    .hero-content,
+    .about-content,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-content {
+        text-align: center;
+    }
+
+    .hero img {
+        height: 330px;
+    }
+
+    .about-content img {
+        height: 320px;
+    }
+
+    .about-content h2 {
+        font-size: 30px;
+    }
+
+}
+
+
+/* =========================
+   MOBILE - 600px
+========================= */
+
+@media (max-width: 600px) {
+
+    .container {
+        width: 90%;
+    }
+
+    .navbar {
+        flex-direction: column;
+        padding: 15px 0;
+        gap: 12px;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 18px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .hero img {
+        height: 260px;
+    }
+
+    .treatments-grid,
+    .reviews-grid,
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .treatment-card img {
+        height: 220px;
+    }
+
+    .gallery-grid img {
+        height: 230px;
+    }
+
+    .about-content img {
+        height: 250px;
+    }
+
+    .about-content h2 {
+        font-size: 27px;
+    }
+
+}
+
+
+/* =========================
+   SMALL MOBILE - 375px
+========================= */
+
+@media (max-width: 375px) {
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    .hero img {
+        height: 220px;
+    }
+
+    .nav-links {
+        gap: 10px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .card-content {
+        padding: 17px;
+    }
+
+    .card-content h3 {
+        font-size: 19px;
+    }
+
+    .btn {
+        padding: 11px 18px;
+        font-size: 14px;
+    }
+
+}
+```
