@@ -1,7 +1,51 @@
-const menu = document.querySelector('.menu');
-const nav = document.querySelector('.nav nav');
-menu?.addEventListener('click', () => {
-  const open = nav.style.display === 'flex';
-  nav.style.display = open ? 'none' : 'flex';
-  if (!open) Object.assign(nav.style, {position:'absolute',top:'118px',left:'18px',right:'18px',zIndex:'10',background:'#fff',padding:'22px',flexDirection:'column',gap:'20px',boxShadow:'0 12px 30px #123b381a'});
+
+// MOBILE MENU
+
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", function () {
+  navLinks.classList.toggle("active");
+
+  if (navLinks.classList.contains("active")) {
+    menuBtn.textContent = "✕";
+  } else {
+    menuBtn.textContent = "☰";
+  }
+});
+
+// CLOSE MENU AFTER CLICKING A LINK
+
+const navItems = document.querySelectorAll("#navLinks a");
+
+navItems.forEach(function (link) {
+  link.addEventListener("click", function () {
+    navLinks.classList.remove("active");
+    menuBtn.textContent = "☰";
+  });
+});
+
+// APPOINTMENT FORM
+
+const appointmentForm = document.getElementById("appointmentForm");
+
+appointmentForm.addEventListener("submit", function (event) {
+  event.preventDefault();
+
+  const name = document.getElementById("patientName").value;
+  const phone = document.getElementById("patientPhone").value;
+  const treatment = document.getElementById("treatment").value;
+
+  if (name.trim() === "" || phone.length !== 10 || treatment === "") {
+    alert("Please enter valid appointment details.");
+    return;
+  }
+
+  alert(
+    "Thank you, " + name +
+    "! Your appointment request has been filled successfully. " +
+    "Please contact the clinic to confirm your appointment."
+  );
+
+  appointmentForm.reset();
 });
