@@ -1,17 +1,34 @@
+
+const menuToggle = document.getElementById("menuToggle");
+const nav = document.getElementById("nav");
+
+menuToggle.addEventListener("click", function() {
+    nav.classList.toggle("open");
+});
+
+nav.querySelectorAll("a").forEach(function(link) {
+    link.addEventListener("click", function() {
+        nav.classList.remove("open");
+    });
+});
+
 document.getElementById("appointmentForm").addEventListener("submit", function(event) {
     event.preventDefault();
 
-    let name = document.getElementById("name").value;
-    let phone = document.getElementById("phone").value;
-    let message = document.getElementById("message").value;
+    const name = document.getElementById("name").value;
+    const phone = document.getElementById("phone").value;
+    const service = document.getElementById("service").value;
+    const message = document.getElementById("message").value;
 
-    let whatsappMessage = `Hello, I want to book an appointment.
-
+    const whatsappMessage =
+        `Hello Bright Bites Dental Care!
 Name: ${name}
 Phone: ${phone}
+Treatment: ${service}
 Message: ${message}`;
 
-    let url = "https://wa.me/916375658700?text=" + encodeURIComponent(whatsappMessage);
+    const url = "https://wa.me/916375658700?text="
+        + encodeURIComponent(whatsappMessage);
 
     window.open(url, "_blank");
 });
