@@ -1,334 +1,61 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Bright Bites Dental Care | Agra</title>
-  <meta name="description" content="Bright Bites Dental Care, Amarpura, Agra. Explore dental treatments and book your dental consultation.">
-  <link rel="stylesheet" href="style.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bright Bites Dental Care</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-  <!-- NAVBAR -->
-  <header class="navbar">
-    <a href="#home" class="logo">
-      <span class="logo-icon">✦</span>
-      <span>BRIGHT BITES<small>DENTAL CARE</small></span>
-    </a>
-
-    <nav id="navLinks">
-      <a href="#home">Home</a>
-      <a href="#about">About</a>
-      <a href="#treatments">Treatments</a>
-      <a href="#reviews">Reviews</a>
-      <a href="#contact">Contact</a>
+<header>
+    <h2>🦷 Bright Bites</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
     </nav>
+</header>
 
-    <a href="#contact" class="nav-btn">Book Appointment ↗</a>
-    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
-  </header>
-
-  <!-- HERO -->
-  <section class="hero" id="home">
-    <div class="hero-content">
-      <span class="eyebrow">WELCOME TO BRIGHT BITES</span>
-      <h1>A healthier smile.<br><span>A happier you.</span></h1>
-      <p>
-        Your smile deserves the best care.
-        Discover comfortable and thoughtful dental
-        care at Bright Bites Dental Care, Agra.
-      </p>
-
-      <div class="hero-buttons">
-        <a href="#contact" class="primary-btn">Book Appointment ↗</a>
-        <a href="#treatments" class="secondary-btn">Explore Treatments</a>
-      </div>
-
-      <div class="hero-note">
-        <span>✦</span> Your smile is our priority
-      </div>
+<section class="hero" id="home">
+    <div>
+        <h1>Your Smile, Our Priority</h1>
+        <p>Professional dental care for a healthy and beautiful smile.</p>
+        <a href="#contact" class="btn">Book Appointment</a>
     </div>
+</section>
 
-    <div class="hero-image">
-      <img
-        src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1000&q=85"
-        alt="Modern dental clinic"
-      >
-      <div class="image-tag">
-        <span>✦</span>
-        <div>
-          <strong>Bright Bites</strong>
-          <small>Dental Care, Agra</small>
-        </div>
-      </div>
+<section id="about">
+    <h2>About Us</h2>
+    <p>Welcome to Bright Bites Dental Care. We provide quality dental care in a friendly and comfortable environment.</p>
+</section>
+
+<section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="service">🦷<h3>Teeth Cleaning</h3></div>
+        <div class="service">😁<h3>Teeth Whitening</h3></div>
+        <div class="service">🪥<h3>Root Canal</h3></div>
+        <div class="service">✨<h3>Dental Implants</h3></div>
     </div>
-  </section>
+</section>
 
-  <!-- FEATURES -->
-  <section class="features">
-    <div class="feature">
-      <span>✦</span>
-      <div><strong>Patient First</strong><small>Care that matters</small></div>
-    </div>
-    <div class="feature">
-      <span>♡</span>
-      <div><strong>Gentle Care</strong><small>Comfortable experience</small></div>
-    </div>
-    <div class="feature">
-      <span>✚</span>
-      <div><strong>Dental Services</strong><small>Care for your smile</small></div>
-    </div>
-  </section>
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Book your appointment today!</p>
+    <form id="appointmentForm">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="tel" id="phone" placeholder="Phone Number" required>
+        <textarea id="message" placeholder="Your Message"></textarea>
+        <button type="submit">Submit</button>
+    </form>
+</section>
 
-  <!-- ABOUT -->
-  <section class="about section" id="about">
-    <div class="about-image">
-      <img
-        src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=900&q=85"
-        alt="Dental clinic interior"
-      >
-    </div>
+<footer>
+    <p>© 2026 Bright Bites Dental Care. All Rights Reserved.</p>
+</footer>
 
-    <div class="about-content">
-      <span class="eyebrow">ABOUT OUR CLINIC</span>
-      <h2>Your smile deserves<br>special attention.</h2>
-      <p>
-        Welcome to Bright Bites Dental Care.
-        We are committed to providing dental care
-        with a focus on patient comfort, hygiene
-        and clear communication.
-      </p>
-      <p>
-        From routine check-ups to advanced dental
-        procedures, our goal is to help you take
-        better care of your smile.
-      </p>
-      <a href="#contact" class="text-link">Visit Our Clinic ↗</a>
-    </div>
-  </section>
-
-  <!-- TREATMENTS -->
-  <section class="treatments section" id="treatments">
-    <div class="section-heading">
-      <span class="eyebrow">OUR SERVICES</span>
-      <h2>Dental care for every smile.</h2>
-      <p>Explore our dental treatment services.</p>
-    </div>
-
-    <div class="treatment-grid">
-
-      <article class="treatment-card">
-        <img src="https://images.unsplash.com/photo-1606811841689-938b8f4a9e6f?auto=format&fit=crop&w=700&q=80" alt="Root canal dental treatment">
-        <div class="treatment-info">
-          <span>01</span>
-          <h3>Root Canal Treatment</h3>
-          <p>Dental care for teeth affected by deep decay or infection.</p>
-        </div>
-      </article>
-
-      <article class="treatment-card">
-        <img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=700&q=80" alt="Teeth cleaning">
-        <div class="treatment-info">
-          <span>02</span>
-          <h3>Teeth Cleaning</h3>
-          <p>Professional cleaning to help maintain oral hygiene.</p>
-        </div>
-      </article>
-
-      <article class="treatment-card">
-        <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=700&q=80" alt="Teeth whitening">
-        <div class="treatment-info">
-          <span>03</span>
-          <h3>Tooth Whitening</h3>
-          <p>Explore options for a brighter-looking smile.</p>
-        </div>
-      </article>
-
-      <article class="treatment-card">
-        <img src="https://images.unsplash.com/photo-1606265752439-1f18756aa5fc?auto=format&fit=crop&w=700&q=80" alt="Dental examination">
-        <div class="treatment-info">
-          <span>04</span>
-          <h3>Tooth Extraction</h3>
-          <p>Dental evaluation and extraction when clinically needed.</p>
-        </div>
-      </article>
-
-      <article class="treatment-card">
-        <img src="https://images.unsplash.com/photo-1606811971598-7d7a9b8e5f4e?auto=format&fit=crop&w=700&q=80" alt="Dental x ray">
-        <div class="treatment-info">
-          <span>05</span>
-          <h3>Dental X-rays</h3>
-          <p>Dental imaging to help assess oral health.</p>
-        </div>
-      </article>
-
-      <article class="treatment-card">
-        <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=700&q=80" alt="Dental check up">
-        <div class="treatment-info">
-          <span>06</span>
-          <h3>Dental Check-up</h3>
-          <p>Routine dental assessments and oral health guidance.</p>
-        </div>
-      </article>
-
-    </div>
-  </section>
-
-  <!-- WHY CHOOSE US -->
-  <section class="why section">
-    <div class="why-content">
-      <span class="eyebrow">WHY BRIGHT BITES</span>
-      <h2>A little care makes<br>a big difference.</h2>
-      <p>We believe in making dental visits informative and comfortable.</p>
-
-      <div class="why-list">
-        <div>✓ Patient-focused approach</div>
-        <div>✓ Focus on hygiene and cleanliness</div>
-        <div>✓ Clear treatment explanations</div>
-        <div>✓ Multiple dental services</div>
-      </div>
-    </div>
-
-    <div class="why-image">
-      <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=900&q=85" alt="Dentist providing dental care">
-    </div>
-  </section>
-
-  <!-- GOOGLE REVIEWS -->
-  <section class="reviews section" id="reviews">
-    <div class="section-heading">
-      <span class="eyebrow">PATIENT FEEDBACK</span>
-      <h2>What patients say.</h2>
-      <p>Read patient experiences on our Google listing.</p>
-    </div>
-
-    <div class="review-panel">
-      <div class="google-logo">
-        <span class="google-g">G</span>
-        <strong>Google Reviews</strong>
-      </div>
-
-      <div class="review-stars">★★★★★</div>
-
-      <h3>Real experiences. Real feedback.</h3>
-      <p>
-        Explore the latest patient ratings and reviews
-        directly on Google.
-      </p>
-
-      <a
-        class="primary-btn"
-        href="https://www.google.com/maps/place/BRIGHT+BITES+DENTAL+CARE/@27.1801194,77.9509478,17z/"
-        target="_blank"
-        rel="noopener"
-      >
-        Read Google Reviews ↗
-      </a>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section class="contact section" id="contact">
-    <div class="section-heading">
-      <span class="eyebrow">GET IN TOUCH</span>
-      <h2>Let's take care of your smile.</h2>
-      <p>Visit our clinic or request an appointment.</p>
-    </div>
-
-    <div class="contact-grid">
-      <div class="contact-details">
-
-        <div class="contact-item">
-          <span>⌖</span>
-          <div>
-            <h3>Clinic Address</h3>
-            <p>
-              Plot No. 6, Shree Banke Bihari Sadan,
-              Saraswati Nagar Colony, Near Maharani Bagh
-              Gate No. 2, Awadhpuri Road, Amarpura,
-              Agra, Uttar Pradesh - 282010
-            </p>
-          </div>
-        </div>
-
-        <div class="contact-item">
-          <span>◷</span>
-          <div>
-            <h3>Opening Hours</h3>
-            <p>Monday – Saturday: 10:00 AM – 8:30 PM</p>
-            <p>Sunday: 10:30 AM – 2:00 PM</p>
-          </div>
-        </div>
-
-        <a
-          class="primary-btn"
-          href="https://www.google.com/maps/place/BRIGHT+BITES+DENTAL+CARE/@27.1801194,77.9509478,17z/"
-          target="_blank"
-          rel="noopener"
-        >
-          Get Directions ↗
-        </a>
-      </div>
-
-      <form id="appointmentForm" class="appointment-form">
-        <h3>Request an Appointment</h3>
-
-        <label for="patientName">Your Name</label>
-        <input id="patientName" type="text" placeholder="Enter your name" required>
-
-        <label for="patientPhone">Phone Number</label>
-        <input id="patientPhone" type="tel" placeholder="Enter phone number" pattern="[0-9]{10}" required>
-
-        <label for="treatment">Select Treatment</label>
-        <select id="treatment" required>
-          <option value="">Choose a treatment</option>
-          <option>Root Canal Treatment</option>
-          <option>Teeth Cleaning</option>
-          <option>Tooth Whitening</option>
-          <option>Tooth Extraction</option>
-          <option>Dental X-rays</option>
-          <option>Dental Check-up</option>
-          <option>Other</option>
-        </select>
-
-        <label for="message">Message</label>
-        <textarea id="message" placeholder="Tell us about your concern"></textarea>
-
-        <button type="submit" class="primary-btn">Submit Request ↗</button>
-        <small class="form-note">Demo form: connect a clinic email or WhatsApp number to receive requests.</small>
-      </form>
-    </div>
-
-    <div class="map">
-      <iframe
-        title="Bright Bites Dental Care location"
-        src="https://www.google.com/maps?q=27.1801194,77.9509478&output=embed"
-        width="100%"
-        height="350"
-        style="border:0"
-        loading="lazy"
-        allowfullscreen
-        referrerpolicy="no-referrer-when-downgrade">
-      </iframe>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer>
-    <a href="#home" class="logo footer-logo">
-      <span class="logo-icon">✦</span>
-      <span>BRIGHT BITES<small>DENTAL CARE</small></span>
-    </a>
-
-    <p>Making every smile brighter.</p>
-    <p class="copyright">© 2026 Bright Bites Dental Care. All rights reserved.</p>
-  </footer>
-
-  <script src="script.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
